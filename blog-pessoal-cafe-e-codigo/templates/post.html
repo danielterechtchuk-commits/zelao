@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leitura de Artigo — Café & Código</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="brand">
+                <div class="brand-mark">C&amp;C</div>
+                <div class="brand-text">
+                    <h1>Café &amp; Código</h1>
+                    <span>Tecnologia, Design &amp; Crônicas</span>
+                </div>
+            </a>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Início</a>
+                <a href="/novo" class="btn btn-primary">+ Nova Publicação</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <article id="article-container" class="article-wrapper" data-post-id="{{ post_id }}">
+            <div class="empty-state">Carregando conteúdo completo...</div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>Café &amp; Código</strong> — Blog Pessoal desenvolvido com HTML, CSS, JavaScript, Python (Flask) e SQLite.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>

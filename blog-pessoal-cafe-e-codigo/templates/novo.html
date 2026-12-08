@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Publicação — Café & Código</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="/" class="brand">
+                <div class="brand-mark">C&amp;C</div>
+                <div class="brand-text">
+                    <h1>Café &amp; Código</h1>
+                    <span>Tecnologia, Design &amp; Crônicas</span>
+                </div>
+            </a>
+            <nav class="nav-links">
+                <a href="/" class="nav-link">Início</a>
+                <a href="/novo" class="btn btn-primary">+ Nova Publicação</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-layout">
+            <section class="form-card">
+                <h2>Escrever Nova Publicação</h2>
+                <p class="form-subtitle">Preencha os campos abaixo para cadastrar um novo artigo no banco de dados do blog.</p>
+
+                <div id="form-alert" class="alert" role="alert"></div>
+
+                <form id="create-post-form">
+                    <div class="form-group">
+                        <label for="title">Título do Artigo *</label>
+                        <input type="text" id="title" name="title" placeholder="Ex: Primeiros passos com APIs REST em Python" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="category">Categoria *</label>
+                            <select id="category" name="category">
+                                <option value="Tutorial">Tutorial</option>
+                                <option value="Artigo">Artigo</option>
+                                <option value="Dicas">Dicas</option>
+                                <option value="Notícias">Notícias</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="author">Autor(a)</label>
+                            <input type="text" id="author" name="author" value="Helena Vasconcelos" placeholder="Seu nome">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cover_url">URL da Imagem de Capa (opcional)</label>
+                        <input type="url" id="cover_url" name="cover_url" placeholder="https://exemplo.com/imagem.jpg">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="summary">Resumo da Publicação *</label>
+                        <input type="text" id="summary" name="summary" maxlength="220" placeholder="Uma breve descrição que aparecerá na página inicial..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="content">Conteúdo Completo *</label>
+                        <textarea id="content" name="content" placeholder="Escreva aqui o texto completo do seu artigo..." required></textarea>
+                    </div>
+
+                    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <button type="submit" class="btn btn-primary">Publicar Artigo</button>
+                        <a href="/" class="btn btn-outline">Cancelar</a>
+                    </div>
+                </form>
+            </section>
+
+            <aside class="preview-card" aria-label="Pré-visualização do cartão">
+                <p style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); margin-bottom: 1rem;">
+                    Pré-visualização do Cartão
+                </p>
+                <div class="post-card" style="box-shadow: none;">
+                    <img id="preview-cover" class="card-cover" src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1000&q=80" alt="Capa">
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span id="preview-category" class="badge">Tutorial</span>
+                            <span>Hoje · Leitura rápida</span>
+                        </div>
+                        <h3 id="preview-title" class="card-title">O título do seu artigo aparecerá aqui</h3>
+                        <p id="preview-summary" class="card-summary">O resumo da sua publicação será exibido no cartão da página inicial...</p>
+                        <div class="card-footer">
+                            <span id="preview-author" class="author-name">Por Helena Vasconcelos</span>
+                            <span class="read-more">Ler artigo →</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p><strong>Café &amp; Código</strong> — Blog Pessoal desenvolvido com HTML, CSS, JavaScript, Python (Flask) e SQLite.</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
